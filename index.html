@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Página Personal - Miguel Jarufe</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * { margin: 0; padding: 0; font-family: system-ui; box-sizing: border-box; }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      color: #e5e7eb;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.95);
+      width: 100%;
+      max-width: 750px;
+      padding: 30px;
+      border-radius: 18px;
+      border: 1px solid rgba(148,163,184,0.3);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    h1 { font-size: 2rem; margin-bottom: 10px; }
+    h2 { margin-top: 25px; margin-bottom: 8px; font-size: 1.2rem; }
+    p { color: #cbd5e1; line-height: 1.5; }
+
+    .section { margin-top: 22px; border-top: 1px solid rgba(100,116,139,0.3); padding-top: 18px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .pill {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(30,41,59,0.9);
+      border: 1px solid rgba(75,85,99,0.8);
+      text-decoration: none;
+      color: #e2e8f0;
+      text-align: center;
+      transition: 0.15s;
+      display: block;
+    }
+
+    .pill:hover {
+      transform: translateY(-2px);
+      background: rgba(56,189,248,0.18);
+    }
+
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    
+    <!-- CABECERA -->
+    <section>
+      <h1>Miguel Jarufe Oviedo</h1>
+      <p>Estudiante de Ciencias de la Computación · 18 años · UCSP · Arequipa, Perú</p>
+    </section>
+
+    <!-- DESCRIPCIÓN PERSONAL (tipo CV) -->
+    <section class="section">
+      <h2>Descripción Personal (CV)</h2>
+      <p>
+        Soy estudiante de segundo semestre de Ciencias de la Computación en la Universidad
+        Católica San Pablo. Me gusta la programación, el desarrollo de videojuegos y aprender
+        tecnologías nuevas. Tengo experiencia básica en C++, Python y Pygame, y busco mejorar
+        mis habilidades participando en proyectos prácticos.
+      </p>
+    </section>
+
+    <!-- CURSOS Y CARRERA -->
+    <section class="section">
+      <h2>Carrera y Cursos</h2>
+      <p>
+        Actualmente curso materias relacionadas con programación, estructuras discretas,
+        matemáticas y fundamentos de la computación. Entre mis cursos más importantes:
+      </p>
+
+      <ul style="margin-top: 10px; padding-left: 20px; color:#cbd5e1;">
+        <li>Programación I / II (C++)</li>
+        <li>Estructuras Discretas</li>
+        <li>Matemática para CC</li>
+        <li>Introducción a la Computación</li>
+        <li>Desarrollo de Videojuegos (Pygame)</li>
+      </ul>
+    </section>
+
+    <!-- PROFESOR -->
+    <section class="section">
+      <h2>Profesor</h2>
+      <div class="grid">
+        <a class="pill" href="https://www.linkedin.com/in/ernesto-cuadros-vargas" target="_blank">
+          👨‍🏫 Ernesto Cuadros Vargas
+        </a>
+      </div>
+    </section>
+
+    <!-- COMPAÑEROS CON LINKEDIN -->
+    <section class="section">
+      <h2>Compañeros (LinkedIn)</h2>
+      <div class="grid">
+        <a class="pill" href="https://www.linkedin.com/in/marializcadenashuillcapacco/" target="_blank">
+          👤 Marializ Cadenas Huillcapacco
+        </a>
+        <a class="pill" href="https://pe.linkedin.com/in/santiago-valdiviezo-1a4baa380" target="_blank">
+          👤 Yamil Santiago Valdiviezo Guardia
+        </a>
+        <a class="pill" href="https://www.linkedin.com/in/roald-macedo-boza-a466a4385" target="_blank">
+          👤 Roald Macedo Boza
+        </a>
+        <a class="pill" href="https://www.linkedin.com/in/estrella-cardenas-4986b1385" target="_blank">
+          👤 Estrella Zunilda Cárdenas Gómez
+        </a>
+      </div>
+    </section>
+
+    <!-- LINKS A PÁGINAS WEB -->
+    <section class="section">
+      <h2>Páginas Web de Mis Compañeros</h2>
+      <div class="grid">
+        <a class="pill" href="https://marializcadenashuillcapacco.github.io/pagina-web/" target="_blank">
+          🌐 Web de Marializ Cadenas
+        </a>
+        <a class="pill" href="https://santiagovaldiviezo10.github.io/santiagovaldiviezo" target="_blank">
+          🌐 Web de Santiago Valdiviezo
+        </a>
+        <a class="pill" href="https://roaldmacedo-boza.github.io/roaldmacedo.github.io" target="_blank">
+          🌐 Web de Roald Macedo
+        </a>
+        <a class="pill" href="https://starzcg.github.io/Estrella-Cardenas/" target="_blank">
+          🌐 Web de Estrella Cárdenas
+        </a>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
